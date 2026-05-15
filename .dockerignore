@@ -1,0 +1,13 @@
+node_modules
+vendor
+.git
+.github
+.vscode
+storage/logs
+storage/framework/cache
+storage/framework/sessions
+storage/framework/testing
+#!docker/prod/nginx/default.conf
+!packages/
+.env
+.env.*
